@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8"/>
+    <title>Portfolio Website</title>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <link rel="stylesheet" href="style.css"/>
+    
+</head>
+<body>
+    
+
+       <nav>
+        <div class="nav-container">
+            <div class="logo" data-aos="zoom-in" data-aos-duration="1500">
+                <span>Briel</span>
+            </div>
+            <div class="links">
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="100"><a href="#">Home</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="200"><a href="#">About</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="300"><a href="#">Skills</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="400"><a href="#">Services</a></div>
+                <div class="link" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="500"><a href="#">Contact</a></div>
+            </div>
+            <i class="fa-solid fa-bars hamburg" onclick="hamburg()"></i>
+        </div>
+          <div class="dropdown">
+            <div class="links">
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Skills</a>
+                <a href="#">Services</a>
+                <a href="#">Contact</a>
+                <i class="fa-solid fa-xmark cancel" onclick="cancel()"></i>
+            </div>
+          </div>
+        </nav>
+
+  </header>
+  <section>
+    <div class="main-container">
+        <div class="image" data-aos="zoom-out" data-aos-duration="3000">
+            <img src="Multimedia content/images/main.jpg" alt="">
+
+        </div>
+        
+    <div class="content">
+        <h1 dat-aos="fade-left" data-aos="fade-left" data-aos-duration="1500" data-aos-delay="700">Hey I'm<span> Briel</span></h1>
+        <div class="typewriter" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="900"><span class="static-text">I'm a</span><label for=""> |</label><span class="dynamic-text"></span>
+        </div>
+        <p data-aos="flip-down" data-aos-duration="1500" data-aos-delay="1100">Navigating the dynamic landscape of [City/Region]'s real estate market requires a blend of local expertise and personalized attention. I'm committed to providing seamless transactions, whether you're searching for your dream home or maximizing your investment. My approach prioritizes clear communication and strategic negotiation, ensuring your real estate goals are not just met, but exceeded.</p>
+        <div class="social-links">
+            <a href="#" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1300"><i class="fa-brands fa-githud"></i></a>
+               <a href="#" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1400"><i class="fa-brands fa-facebook"></i></a>
+               <a href="#" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1500"><i class="fa-brands fa-linkedin"></i></a>
+               <a href="#" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1600"><i class="fa-brands fa-twitter"></i></a>
+               <a href="#" data-aos="fade-up" data-aos-duration="1500" data-aos-delay="1700"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+        <div class="btn" data-aos="zoom-in" data-aos-duration="1800">
+            <button>Hire me</button>
+        </div>
+    </div>
+</div>
+
+  </section>
+
+
+
+  <section class="about" id="about">
+    <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1500"><span>About Me</span></div>
+        <div class="about-details">
+            <div class="left" data-aos="fade-right" data-aos-duration="1500" data-aos-delay="200">
+                <img src="Multimedia content/images/main.jpg" alt="">
+
+            </div>
+            <div class="right">
+                <div class="topic" data-aos="fade-left" data-aos-duration="200">Selling Properties Is My Passion</div>
+                <p data-aos="flip-down" data-aos-duration="1500" data-aos-delay="300">
+                    More than just transactions, real estate is my passion. I thrive on connecting people with their ideal properties, turning aspirations into addresses. I'm dedicated to providing a personalized experience, fueled by genuine enthusiasm for helping you achieve your real estate dreams.
+                    I dedicate myself to understanding your unique needs and navigating the market with unwavering commitment, ensuring a rewarding and enjoyable real estate journey. Our proficiency extends beyond surface-level transactions; it's rooted in a deep understanding of market dynamics, negotiation strategies, and meticulous attention to detail. This robust skill set, honed through continuous learning and practical experience, translates directly into informed decisions and successful outcomes for our clients, demonstrating that our knowledge is the cornerstone of our expertise.
+
+                </p>
+                <div class="button"  data-aos="zoom-in-right" data-aos-duration="1800" data-aos-delay="400">
+                    <button>Download CV</button>
+                </div>
+
+            </div>
+        </div>
+    </div>
+  </section>
+
+
+
+  <section class="skills" id="skills">
+    <div class="content">
+        <div class="title" data-aos="fade-up" data-aos-duration="1200"><span>My Skills</span></div>
+        <div class="skills-details">
+            <div class="text">
+                <div class="topic" data-aos="fade-right" data-aos-duration="1200" data-aos-delay="200">Skills Reflects Our Knowledge</div>
+                <p data-aos="fade-right"  data-aos-duration="1200" data-aos-delay="400">Our proficiency extends beyond surface-level transactions; it's rooted in a deep understanding of market dynamics, negotiation strategies, and meticulous attention to detail. This robust skill set, honed through continuous learning and practical experience, translates directly into informed decisions and successful outcomes for our clients, demonstrating that our knowledge is the cornerstone of our expertise.</p>
+                <div class="experience">
+                    <div class="num">10</div>
+                    <div class="exp">
+                        Years Of <br>
+                        Experience
+
+                    </div>
+
+                </div>
+
+
+            </div>
+            <div class="boxes">
+                <div class="box">
+                    <div class="star"><span style="font-size: 2em; color: gold;">&#9733</span>Client Satisfaction</div>
+                    <div class="per">98%</div>
+            </div>
+                
+
+                </div>
+                <div class="box">
+                    <div class="checkmark"><span style="font-size: 2em; color: green;">
+                        <i class="fa fa-home"></i>
+                        <i class="fa fa-check"></i>
+                    </span>Over 100KUSD In Closed Transactions</div>
+                    <div class="per">90%</div>
+                </div>
+                    
+
+
+                </div>
+                <div class="boxes">
+                    <div class="box">
+                        <div class="award"><span style="font-size: 2em; color: gold;">🏆</span>Top 10% Sales Performance</div>
+    
+
+                </div>
+                    
+
+            </div>
+            <div class="boxes">
+                <div class="box">
+                    <div class="star"><span style="font-size: 2em;">📅</span>Average Of 30 Days To Close Deal</div>
+                    <div class="per">90%</div>
+
+            </div>
+               
+        </div>
+
+    </div>
+
+
+
+
+
+
+  </section>
+
+
+
+  <section class="services" id="sevices">
+    <div class="content">
+        <div class="title"><span>My Services</span></div>
+        <div class="boxes">
+            <div class="box">
+                <div class="icon">
+                    <i class="fas fa-desktop"></i>
+
+                </div>
+                <div class="topic">Buyer Representation</div>
+                <p>Finding your dream home is more than just a transaction; it's a personal journey. I'll guide you through every step, from initial property searches and viewings to expert negotiation and closing. My goal is to ensure you find the perfect home that meets your needs and exceeds your expectations, all while making the process as smooth and stress-free as possible</p>
+
+            </div>
+            <div class="box">
+                <div class="icon">
+                    <i class="fas fa-chart-home"></i>
+
+                </div>
+                <div class="topic">Seller Representation</div>
+                <p>Selling your property requires strategic marketing and a deep understanding of the current market. I'll leverage my expertise to showcase your home's best features, attract qualified buyers, and negotiate the best possible price. From professional photography and online listings to open houses and closing, I'll handle every detail with precision and care.</p>
+
+
+            </div>
+            <div class="box">
+                <div class="icon">
+                    <i class="fas fa-chart-line"></i>
+
+                </div>
+                <div class="topic">Investment Property Services</div>
+                <p>Building a successful real estate portfolio requires a keen eye for opportunity and a thorough understanding of market trends. I provide expert guidance on identifying and securing profitable investment properties, whether you're a seasoned investor or just starting out. I'll help you analyze potential returns, navigate complex transactions, and maximize your investment's potential.</p>
+
+            </div>
+            <div class="box">
+                <div class="icon">
+                    <i class="fas fa-building-columns"></i>
+
+                </div>
+
+
+            </div>
+            <div class="topic"> Market Analysis</div>
+            <p>In today's dynamic real estate market, informed decisions are crucial. I offer comprehensive market analysis, providing you with up-to-date data and insights on property values, trends, and neighborhood dynamics. This information empowers you to make confident choices, whether you're buying, selling, or investing.</p>
+
+        </div>
+        <div class="box">
+            <div class="icon">
+                <i class="fa fa-chart-area"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+  </section>
+
+
+  <section class="contact" id="contact">
+    <div class="content">
+        <div class="title"><span>Contact Me</span></div>
+        <div class="text">
+            <div class="topic">Hve Any Properties?</div>
+            <p>Have properties you'd like to explore? Leverage my expertise to navigate the real estate market effectively. Contact me today to discuss your needs and discover how I can assist you in achieving your property objectives. If you're Ready to take the next step with your property? Contact me now to schedule a consultation or ask any questions. I'm eager to help you achieve your real estate aspirations.</p>
+            <div class="button">
+                <button>Let's Chat</button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+
+  </section>
+
+
+  <footer>
+    <div class="text">
+        <span>Created By<a href="#">Sir Briel</a> | &#169; 2025 All Rights Reserved</span>
+
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({offset:0});
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
